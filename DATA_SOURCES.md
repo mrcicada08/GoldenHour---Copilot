@@ -7,7 +7,7 @@
 ## Checklist
 
 | id | Name in JSON | Priority and verified | 
-|---|---|---|---|---|---|
+|---|---|---|
 | hosp-miot | MIOT International Trauma Centre | normal |
 | hosp-rela | Dr. Rela Institute & Medical Centre | normal | 
 | hosp-chromepet-gh | Chromepet Government General Hospital | normal|
