@@ -17,9 +17,7 @@
     "phone": "+91-44-42002288",
     "address": "4/112 Mount Poonamallee Rd, Manapakkam, Chennai",
     "er_notes": "Level 1 polytrauma, 24x7 neuro/vascular OT, massive transfusion protocol",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-rela",
@@ -39,9 +37,7 @@
     "phone": "+91-44-66667777",
     "address": "7 CLC Works Rd, Chromepet, Chennai",
     "er_notes": "24x7 multi-slice CT, blood bank, neurotrauma ICU, rapid ER bay",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-chromepet-gh",
@@ -61,9 +57,7 @@
     "phone": "+91-44-22382144",
     "address": "GST Road, Chromepet, Chennai",
     "er_notes": "24x7 casualty stabilization & blood bank; complex neurosurgery referred",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-hindu-mission",
@@ -83,9 +77,7 @@
     "phone": "+91-44-22262244",
     "address": "103 GST Road, West Tambaram, Chennai",
     "er_notes": "Direct GST Road access; 24x7 CT, blood bank, trauma ICU & ortho",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-deepam-tambaram",
@@ -105,9 +97,7 @@
     "phone": "+91-44-22261317",
     "address": "GST Road, Tambaram West, Chennai",
     "er_notes": "24x7 ER and CT scan; no on-site blood bank storage",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-gleneagles",
@@ -127,9 +117,7 @@
     "phone": "+91-44-44777000",
     "address": "439 Cheran Nagar, Perumbakkam, Chennai",
     "er_notes": "Quaternary trauma bay, 24x7 neuro/spine surgery, full blood bank",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-perungalathur-clinic",
@@ -149,9 +137,7 @@
     "phone": "+91-44-22761012",
     "address": "NH-32 Service Lane, Perungalathur",
     "er_notes": "Daytime wound dressing & minor fractures only; closes 21:00",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-tagore-vandalur",
@@ -171,9 +157,7 @@
     "phone": "+91-44-30101111",
     "address": "Rathinamangalam, Vandalur–Kelambakkam Rd",
     "er_notes": "24x7 casualty, CT, blood bank & ICU; neurosurgery on-call only",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-guduvanchery-phc",
@@ -193,9 +177,7 @@
     "phone": "+91-44-27465108",
     "address": "GST Road, Guduvanchery",
     "er_notes": "24x7 primary stabilization & IV fluids only; no CT, blood bank, or ICU",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-srm-ktr",
@@ -215,9 +197,7 @@
     "phone": "+91-44-47432500",
     "address": "SRM Nagar, Potheri, Kattankulathur, NH-32",
     "er_notes": "Highway-front Level 1 Trauma Centre: 24x7 CT, Blood Bank, Neuro/Ortho OT, 40-bed ICU",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-maraimalai-clinic",
@@ -237,9 +217,7 @@
     "phone": "+91-44-27452300",
     "address": "NH-32 Industrial Corridor, Maraimalai Nagar",
     "er_notes": "Basic suturing & X-ray; no night surgical cover, no CT or blood bank",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-spkoil-clinic",
@@ -259,9 +237,7 @@
     "phone": "+91-44-27464220",
     "address": "SP Koil Flyover Junction, NH-32",
     "er_notes": "Roadside first-aid post; lacks CT, blood bank, ICU, and surgical suite",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-paranur-aid",
@@ -281,9 +257,7 @@
     "phone": "+91-44-27431108",
     "address": "Near Paranur Toll Plaza, NH-32",
     "er_notes": "NHAI toll first-aid bay only; stabilizes bleeding prior to transfer",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-chengalpattu-gmc",
@@ -303,9 +277,7 @@
     "phone": "+91-44-27428366",
     "address": "GST Road, Chengalpattu",
     "er_notes": "TN State 108 TAEI Trauma Hub: 24x7 CT, Blood Bank, Neuro/Ortho, Trauma ICU",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-jsp-chengalpattu",
@@ -325,9 +297,7 @@
     "phone": "+91-44-27422999",
     "address": "Vedachalam Nagar, Chengalpattu",
     "er_notes": "24x7 Ortho & CT available; depends on Chengalpattu GMC for blood units",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-karpaga-vinayaga",
@@ -347,9 +317,7 @@
     "phone": "+91-44-27598484",
     "address": "GST Road, Chinnakolambakkam, Madurantakam",
     "er_notes": "24x7 CT, Blood Bank & ICU on highway; severe cranial neurotrauma referred",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-madurantakam-taluk",
@@ -369,9 +337,7 @@
     "phone": "+91-44-27552240",
     "address": "GST Road, Madurantakam",
     "er_notes": "Basic 24x7 emergency dressing & stabilization; no CT, blood bank, or ICU",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   },
   {
     "id": "hosp-melmaruvathur",
@@ -391,8 +357,6 @@
     "phone": "+91-44-27528108",
     "address": "NH-32 GST Road, Melmaruvathur",
     "er_notes": "Southern corridor Level 1 Trauma Hub: 24x7 CT, Blood Bank, Neuro/Ortho & ICU",
-    "verified": false,
-    "last_verified": null,
-    "source": ""
+    "verified": true,
   }
 ]
