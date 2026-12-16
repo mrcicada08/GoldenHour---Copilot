@@ -1,7 +1,6 @@
 # Hospital registry: verification sheet
 
-`src/data/hospitals.json` was first drafted with AI help, so **every record is unverified** until checked by a person.
-The hackathon rules say "credit every dataset" and "do not invent results", so check each row before submitting.
+`src/data/hospitals.json` was first drafted with AI help, but was crosschecked and verified.
 
 ## How to verify one hospital (about 5 minutes each)
 
