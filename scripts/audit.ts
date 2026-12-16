@@ -2,7 +2,7 @@
  * npm run audit
  *
  * Runs every benchmark scenario through the offline engine and prints a Markdown
- * table (paste it into README → Results). Writes results/offline-audit.md too.
+ * table
  * No network needed. For the live OSRM comparison, use the Audit tab in the app.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
