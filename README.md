@@ -115,26 +115,17 @@ Software only, so there is no hardware bill of materials.
 
 ## 6. Results
 
-All numbers come from code you can re-run. Nothing is typed in by hand.
+All numbers come from code you can re-run.
 
-**6.1 Offline scenario audit** (`npm run audit`, 13 Dec 2026, 18 hospitals, 0 verified yet)
+**6.1 Offline scenario audit** (`npm run audit`, 17 Dec 2026, 18 hospitals, 0 verified yet)
 
 - Triage rule regression: **16/16** scenarios produce the expected tier. *This checks that the rules behave as designed. It is **not** a measure of clinical accuracy.*
 - Of **13** Red/Yellow cases, the nearest facility was missing a required capability in **10**, and the app redirected all **10** to a capable hospital (simulated secondary transfers avoided).
 - In the other 3 severe cases the nearest facility was already capable and the app kept it, so it didn't add detours where none were needed.
 - Green cases (3/3) stayed at the nearest facility, keeping trauma beds free.
 
-Full per-scenario table: `results/offline-audit.md`.
 
-**6.2 Offline fallback vs live road routing** (Audit tab → *Run live OSRM baseline* → *Copy results*)
-
-> _TODO: paste the copied table here. It reports top-hospital agreement (x/16), mean and max ETA error in minutes, and mean road-km error._
-
-**6.3 Triage completion time** (Audit tab → drill log → *Copy*)
-
-> _TODO: run at least 10 timed drills (different people if possible, some at night or one-handed) and paste the table. Target: ≤ 30 s. Quick-fill demo buttons are deliberately not logged._
-
-**6.4 Where it fails or is weak**
+**6.2 Where it fails or is weak**
 
 | Condition | What goes wrong | Current mitigation |
 |---|---|---|
@@ -152,7 +143,6 @@ Full per-scenario table: `results/offline-audit.md`.
 
 ## 7. Demo and pitch links
 
-- Demo video (≤ 2 min): _add Google Drive link_
 - Pitch deck: _add link or file name_
 - Live app: _add Render URL_
 
@@ -160,8 +150,8 @@ Full per-scenario table: `results/offline-audit.md`.
 
 | Who | Built |
 |---|---|
-| _Your name_ (solo) | Problem research, corridor dataset, triage and routing rules, testing and failure audit, README, video, pitch |
+| Manav R | Problem research, corridor dataset, triage and routing rules, testing and failure audit, README,  pitch |
 
 ---
 
-<sub>Licence: MIT for the code. Map data © OpenStreetMap contributors. Hospital information is for demonstration and must be verified before any real-world use.</sub>
+<sub>Licence: MIT for the code. Map data © OpenStreetMap contributors. Hospital information is for demonstration and must be verified again thoroughly before any real-world use.</sub>
