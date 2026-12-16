@@ -12,7 +12,7 @@ GoldenHour Copilot is an offline-first web app that gives bystanders a 5-questio
 | Run locally | `npm install && npm run dev` → <http://localhost:3000> (Node 20+) |
 | Prove the logic | `npm test` (52 tests) · `npm run audit` (prints the scenario results table) |
 | 90-second tour | Triage tab → tap 5 answers → **Route** tab (see the clinic it skipped) → **Pre-Alert** tab (SMS + QR) → toggle **Dead-zone sim** and watch it keep working |
-| Demo video · Pitch deck | see [section 7](#7-demo-and-pitch-links) |
+|  Pitch deck | see [section 7] |
 
 ---
 
