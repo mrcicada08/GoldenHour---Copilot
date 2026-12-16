@@ -99,7 +99,7 @@ export const TriageView: React.FC<TriageViewProps> = ({
           </div>
         </div>
 
-        {/* Quick demo triggers for evaluators & rapid drill testing */}
+       
         <div className="flex flex-wrap items-center gap-2 text-xs text-[#9BA4B2]">
           <span className="mr-1 font-medium text-[#C5CCD6]">Quick test cases:</span>
           <button
