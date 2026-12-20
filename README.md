@@ -129,7 +129,6 @@ All numbers come from code you can re-run.
 
 | Condition | What goes wrong | Current mitigation |
 |---|---|---|
-
 | **Capability ≠ availability** | The registry says a CT exists, not that it is working or that the ICU has a bed at 2 AM | Backup hospitals are always listed. The pre-alert lets 108 confirm acceptance en route |
 | **Internal bleeding** | Bystanders can't see abdominal or chest bleeding, so "no severe bleeding" may be wrong | Unconscious or abnormal breathing → Red regardless. Entrapment always asks for blood bank + ICU. Still a real gap |
 | **Night / rain** | Shaky hands, wet screen, glare | 56 px buttons, dark high-contrast theme. *Not yet tested in actual rain* |
