@@ -95,7 +95,7 @@ npm run preview      # serve the build on http://localhost:4173 (needed to test 
 
 **Try offline mode properly:** run `npm run build && npm run preview`, open the page once, then set Chrome DevTools → Network → *Offline* (or switch the phone to airplane mode) and reload. Triage, ranking, pre-alert text and QR all keep working; only the map tiles you never viewed and the live road line disappear.
 
-**Deploy:** static site. `render.yaml` is included (build `npm ci && npm run build`, publish `dist`). Any static host works.
+**Deploy:** static site. (build `npm ci && npm run build`, publish `dist`). Any static host works.
 
 ## 5. Data or components
 
@@ -109,7 +109,7 @@ Software only, so there is no hardware bill of materials.
 | OSRM public demo server | Road travel times (router.project-osrm.org), fair use ≤ 1 req/s | ₹0 |
 | Hosting | Render static site, free tier | ₹0 |
 
-**Pilot running cost (estimate):** ₹15,000–25,000 per month per state corridor for hosting, an SMS gateway for automated pre-alerts, and a part-time registry maintainer.
+
 
 **Credits:** START triage concept (Newport Beach Fire Dept. & Hoag Hospital, 1983), used here as a simplified bystander adaptation. Libraries: React, Vite, Tailwind CSS, Leaflet, OSRM, Workbox / vite-plugin-pwa, qrcode.react, lucide-react, Vitest. The first UI scaffold was generated with Google AI Studio from my own written plan. The logic, data and tests were reviewed and changed by hand.
 
@@ -117,7 +117,7 @@ Software only, so there is no hardware bill of materials.
 
 All numbers come from code you can re-run.
 
-**6.1 Offline scenario audit** (`npm run audit`, 17 Dec 2026, 18 hospitals, 0 verified yet)
+**6.1 Offline scenario audit** (`npm run audit`, 17 Dec 2026, 18 hospitals, 18 partially verified)
 
 - Triage rule regression: **16/16** scenarios produce the expected tier. *This checks that the rules behave as designed. It is **not** a measure of clinical accuracy.*
 - Of **13** Red/Yellow cases, the nearest facility was missing a required capability in **10**, and the app redirected all **10** to a capable hospital (simulated secondary transfers avoided).
@@ -129,7 +129,7 @@ All numbers come from code you can re-run.
 
 | Condition | What goes wrong | Current mitigation |
 |---|---|---|
-| **Hospital data is unverified** | Capability flags and phone numbers are demo data until checked. Wrong data means wrong routing | Unverified records are labelled in the UI and their "Call ER" buttons are disabled. See `DATA_SOURCES.md` |
+
 | **Capability ≠ availability** | The registry says a CT exists, not that it is working or that the ICU has a bed at 2 AM | Backup hospitals are always listed. The pre-alert lets 108 confirm acceptance en route |
 | **Internal bleeding** | Bystanders can't see abdominal or chest bleeding, so "no severe bleeding" may be wrong | Unconscious or abnormal breathing → Red regardless. Entrapment always asks for blood bank + ICU. Still a real gap |
 | **Night / rain** | Shaky hands, wet screen, glare | 56 px buttons, dark high-contrast theme. *Not yet tested in actual rain* |
@@ -144,7 +144,7 @@ All numbers come from code you can re-run.
 ## 7. Demo and pitch links
 
 - Pitch deck: _add link or file name_
-- Live app: _add Render URL_
+- Live app: https://goldenhour-copilot.onrender.com/
 
 ## 8. Team
 
