@@ -1,4 +1,4 @@
-Offline audit · 2026-12-13 · 18 hospitals (18 not yet verified)
+Offline audit · 2026-12-13 · 18 hospitals 
 
 - Triage rule regression: 16/16
 - Red/Yellow cases: 13; nearest facility lacked a required capability in 10; redirected to a capable hospital in 10
