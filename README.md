@@ -143,7 +143,7 @@ All numbers come from code you can re-run.
 
 ## 7. Demo and pitch links
 
-- Pitch deck: _add link or file name_
+- Pitch deck: https://drive.google.com/file/d/1iCqX7qFCDismMerBCvbjZIHG6-gpN164/view?usp=sharing
 - Live app: https://goldenhour-copilot.onrender.com/
 
 ## 8. Team
