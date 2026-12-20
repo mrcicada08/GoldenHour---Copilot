@@ -40,7 +40,7 @@ One phone screen, three jobs, no login and no data connection required.
 **Who uses it**
 
 - **Bystanders** (truck drivers, shopkeepers, passing riders): big buttons, plain words, works at night.
-- **108 crews**: get a structured message before they arrive and a second opinion on the destination.
+- **Emergency crews**: get a structured message before they arrive and a second opinion on the destination.
 - **ER intake**: advance notice to prepare blood, CT or a trauma bay.
 - **District health office**: maintains the hospital capability list (one JSON file).
 
